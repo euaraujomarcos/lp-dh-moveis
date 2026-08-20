@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Móveis Planejados em Uberlândia | DH Móveis</title>
+<meta name="description" content="Móveis planejados sob medida em Uberlândia-MG. Fabricação própria, projeto 3D grátis, garantia de 2 anos e parcelamento em até 18x. Há 17 anos transformando ambientes. Peça seu orçamento pelo WhatsApp.">
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+
+<meta property="og:title" content="DH Móveis Planejados em Uberlândia">
+<meta property="og:description" content="Móveis planejados sob medida com fabricação própria, projeto 3D grátis e garantia de 2 anos. Parcele em até 18x.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/cozinha-branca.jpg">
+<meta property="og:locale" content="pt_BR">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "DH Móveis Planejados",
+  "image": "assets/logo.jpg",
+  "description": "Móveis planejados residenciais e comerciais sob medida, com fabricação própria, há 17 anos em Uberlândia-MG.",
+  "telephone": "+55-34-99797-4617",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Monjolo, 348 - Morumbi",
+    "addressLocality": "Uberlândia",
+    "addressRegion": "MG",
+    "postalCode": "38407-312",
+    "addressCountry": "BR"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "32"
+  },
+  "areaServed": "Uberlândia, MG",
+  "sameAs": ["https://www.instagram.com/dhmoveiss/"]
+}
+</script>
+
+<!-- TODO Meta Pixel: substituir SEU_PIXEL_ID e descomentar antes de rodar tráfego
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'SEU_PIXEL_ID');
+fbq('track', 'PageView');
+</script>
+-->
+<!-- TODO Google tag (GA4): substituir G-XXXXXXX e descomentar antes de rodar tráfego
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXX');
+</script>
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+
+<style>
+  :root {
+    --bg: #FAF7F2;
+    --surface: #FFFFFF;
+    --ink: #26282C;
+    --ink-soft: #5C5F66;
+    --wood: #C9A876;
+    --wood-deep: #A97845;
+    --slate: #6E7680;
+    --line: #E7E0D4;
+    --whats: #25D366;
+    --whats-deep: #128C4B;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  img, video { max-width: 100%; display: block; }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: "Bricolage Grotesque", Georgia, serif; line-height: 1.15; text-wrap: balance; }
+  h2 { font-size: clamp(26px, 4.5vw, 38px); font-weight: 700; margin-bottom: 12px; }
+  .section { padding: 64px 0; }
+  .section-head { max-width: 640px; margin-bottom: 36px; }
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: .14em; text-transform: uppercase;
+    color: var(--wood-deep);
+    margin-bottom: 8px;
+  }
+  .section-head p { color: var(--ink-soft); font-size: 17px; }
+
+  /* Botões */
+  .btn-whats {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--whats);
+    color: #fff;
+    font-weight: 600; font-size: 16px;
+    padding: 15px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(18, 140, 75, .3);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-whats:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(18, 140, 75, .35); }
+  .btn-whats:focus-visible { outline: 3px solid var(--whats-deep); outline-offset: 3px; }
+  .btn-whats svg { width: 22px; height: 22px; flex: none; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(250, 247, 242, .92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px;
+    padding: 12px 20px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+  .brand strong {
+    font-family: "Bricolage Grotesque", Georgia, serif;
+    font-size: 17px; line-height: 1.15; display: block;
+  }
+  .brand small { font-size: 11.5px; color: var(--ink-soft); letter-spacing: .06em; text-transform: uppercase; }
+  .nav-links { display: flex; gap: 26px; list-style: none; }
+  .nav-links a { text-decoration: none; font-size: 15px; font-weight: 500; color: var(--ink-soft); }
+  .nav-links a:hover { color: var(--ink); }
+  .nav .btn-whats { padding: 10px 20px; font-size: 14.5px; box-shadow: none; }
+  @media (max-width: 860px) { .nav-links { display: none; } }
+
+  /* Hero */
+  .hero { padding: 56px 0 64px; overflow: hidden; }
+  .hero-grid {
+    display: grid; grid-template-columns: 1.1fr .9fr;
+    gap: 48px; align-items: center;
+  }
+  @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 36px; } }
+  .hero h1 {
+    font-size: clamp(32px, 5.5vw, 52px);
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+  .hero h1 em { font-style: normal; color: var(--wood-deep); }
+  .hero .sub { font-size: 18px; color: var(--ink-soft); max-width: 52ch; margin-bottom: 26px; }
+  .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13.5px; font-weight: 600;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 7px 15px;
+  }
+  .badge .star { color: #E8A33D; }
+  .hero-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+  .hero-cta .note { font-size: 13.5px; color: var(--ink-soft); }
+  .hero-photo {
+    position: relative;
+    height: 560px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 24px 48px rgba(38, 40, 44, .18);
+  }
+  @media (max-width: 860px) { .hero-photo { height: 420px; } }
+  .hero-carousel .hc-slide {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity .6s ease;
+  }
+  .hero-carousel .hc-slide.is-active { opacity: 1; }
+  .hc-dots {
+    position: absolute; top: 14px; right: 14px; z-index: 2;
+    display: flex; gap: 6px;
+  }
+  .hc-dot {
+    width: 9px; height: 9px;
+    border-radius: 999px;
+    border: none; padding: 0;
+    background: rgba(255, 255, 255, .5);
+    cursor: pointer;
+    transition: width .2s ease, background .2s ease;
+  }
+  .hc-dot.is-active { background: #fff; width: 22px; }
+  .hc-dot:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-carousel .hc-slide, .hc-dot { transition: none; }
+  }
+  .hero-photo figcaption {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 40px 20px 16px;
+    background: linear-gradient(transparent, rgba(38, 40, 44, .75));
+    color: #fff; font-size: 13.5px; font-weight: 500;
+  }
+
+  /* Barra de confiança */
+  .trust { background: var(--ink); color: #F3EFE8; padding: 26px 0; }
+  .trust-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 20px; text-align: center;
+  }
+  @media (max-width: 860px) { .trust-grid { grid-template-columns: repeat(2, 1fr); } }
+  .trust b {
+    display: block;
+    font-family: "Bricolage Grotesque", Georgia, serif;
+    font-size: clamp(22px, 3vw, 30px);
+    color: var(--wood);
+    font-variant-numeric: tabular-nums;
+  }
+  .trust span { font-size: 13.5px; opacity: .85; }
+
+  /* Portfólio */
+  .portfolio-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+  }
+  @media (max-width: 860px) { .portfolio-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .portfolio-grid { grid-template-columns: 1fr; } }
+  .work {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .work img, .work video { width: 100%; height: 380px; object-fit: cover; }
+  .work figcaption {
+    position: absolute; left: 12px; bottom: 12px;
+    background: rgba(38, 40, 44, .82);
+    color: #fff;
+    font-size: 12.5px; font-weight: 600;
+    letter-spacing: .04em;
+    padding: 6px 13px;
+    border-radius: 999px;
+    pointer-events: none;
+  }
+  .portfolio-more { margin-top: 26px; text-align: center; }
+  .portfolio-more a { color: var(--wood-deep); font-weight: 600; }
+
+  /* Como funciona */
+  .steps { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+  @media (max-width: 860px) { .steps-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .steps-grid { grid-template-columns: 1fr; } }
+  .step-num {
+    font-family: "Bricolage Grotesque", Georgia, serif;
+    font-size: 34px; font-weight: 700;
+    color: var(--wood);
+  }
+  .step h3 { font-size: 18px; margin: 6px 0 6px; }
+  .step p { font-size: 14.5px; color: var(--ink-soft); }
+
+  /* Diferenciais */
+  .diff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 860px) { .diff-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .diff-grid { grid-template-columns: 1fr; } }
+  .diff {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .diff .icon {
+    width: 42px; height: 42px;
+    border-radius: 10px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 14px;
+    color: var(--wood-deep);
+  }
+  .diff .icon svg { width: 22px; height: 22px; }
+  .diff h3 { font-size: 17px; margin-bottom: 6px; }
+  .diff p { font-size: 14.5px; color: var(--ink-soft); }
+
+  /* Amplificação da dor */
+  .pain-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  @media (max-width: 640px) { .pain-grid { grid-template-columns: 1fr; } }
+  .pain {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid #B85C4A;
+    border-radius: var(--radius);
+    padding: 22px 24px;
+  }
+  .pain h3 { font-size: 17px; margin-bottom: 6px; }
+  .pain p { font-size: 14.5px; color: var(--ink-soft); }
+  .pivot {
+    margin-top: 30px;
+    text-align: center;
+    font-family: "Bricolage Grotesque", Georgia, serif;
+    font-size: clamp(19px, 3vw, 24px);
+    font-weight: 600;
+    color: var(--wood-deep);
+    text-wrap: balance;
+  }
+
+  /* Entregáveis */
+  .deliver-list {
+    list-style: none;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 12px 28px;
+    padding: 0;
+    margin-bottom: 42px;
+    max-width: 820px;
+  }
+  @media (max-width: 640px) { .deliver-list { grid-template-columns: 1fr; } }
+  .deliver-list li {
+    position: relative;
+    padding-left: 34px;
+    font-size: 15.5px;
+    font-weight: 500;
+  }
+  .deliver-list li::before {
+    content: "✓";
+    position: absolute; left: 0; top: 0;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--wood);
+    color: #fff;
+    font-size: 13px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .gallery-title {
+    font-size: 21px;
+    margin-bottom: 16px;
+  }
+
+  /* Qualificação */
+  .qual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 640px) { .qual-grid { grid-template-columns: 1fr; } }
+  .qual {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 28px;
+  }
+  .qual h3 { font-size: 20px; margin-bottom: 8px; color: var(--wood-deep); }
+  .qual p { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 12px; }
+  .qual ul { padding-left: 20px; font-size: 15px; }
+  .qual li { margin-bottom: 4px; }
+  .qual-note {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 15.5px;
+    font-weight: 500;
+  }
+
+  /* Depoimentos */
+  .reviews-grid {
+    display: grid; grid-template-columns: 320px 1fr;
+    gap: 24px; align-items: start;
+  }
+  @media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; } }
+  .rating-card {
+    background: var(--ink);
+    color: #F3EFE8;
+    border-radius: var(--radius);
+    padding: 30px;
+    text-align: center;
+  }
+  .rating-card .score {
+    font-family: "Bricolage Grotesque", Georgia, serif;
+    font-size: 56px; font-weight: 700;
+    color: var(--wood);
+    line-height: 1;
+  }
+  .rating-card .stars { color: #E8A33D; font-size: 20px; letter-spacing: 3px; margin: 8px 0 4px; }
+  .rating-card p { font-size: 14px; opacity: .85; margin-bottom: 18px; }
+  .rating-card a {
+    display: inline-block;
+    font-size: 14px; font-weight: 600;
+    color: var(--wood);
+    text-decoration: none;
+    border: 1px solid var(--wood);
+    border-radius: 999px;
+    padding: 9px 20px;
+  }
+  .quotes { display: grid; gap: 16px; }
+  .quote {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    font-size: 15px;
+  }
+  .quote .q-stars { color: #E8A33D; letter-spacing: 2px; margin-bottom: 8px; }
+  .quote .who { margin-top: 10px; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); }
+
+  /* FAQ */
+  .faq-list { max-width: 760px; }
+  .faq-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 18px 22px;
+    font-weight: 600; font-size: 15.5px;
+    display: flex; justify-content: space-between; align-items: center; gap: 14px;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: "+";
+    font-family: "Bricolage Grotesque", Georgia, serif;
+    font-size: 22px; color: var(--wood-deep);
+    flex: none;
+    transition: transform .2s ease;
+  }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item .answer { padding: 0 22px 18px; font-size: 15px; color: var(--ink-soft); }
+
+  /* CTA final */
+  .final {
+    background: var(--ink);
+    color: #F3EFE8;
+    text-align: center;
+    padding: 72px 0;
+  }
+  .final h2 { color: #fff; max-width: 22ch; margin: 0 auto 14px; }
+  .final p { opacity: .85; max-width: 54ch; margin: 0 auto 30px; }
+  .final .place { margin-top: 26px; font-size: 14px; opacity: .8; }
+  .final .place a { color: var(--wood); }
+
+  footer { padding: 34px 0; }
+  .foot {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 16px;
+    font-size: 13.5px; color: var(--ink-soft);
+  }
+  .foot a { color: var(--wood-deep); text-decoration: none; font-weight: 500; }
+
+  /* Botão flutuante */
+  .float-whats {
+    position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 60;
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    background: var(--whats);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 18px rgba(18, 140, 75, .4);
+    transition: transform .15s ease;
+  }
+  .float-whats:hover { transform: scale(1.08); }
+  .float-whats svg { width: 32px; height: 32px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn-whats, .float-whats, .faq-item summary::after { transition: none; }
+  }
+
+  /* ===== Responsividade por faixa de tela ===== */
+
+  /* Desktops largos */
+  @media (min-width: 1440px) {
+    .wrap, .nav { max-width: 1220px; }
+    .hero-photo { height: 620px; }
+  }
+
+  /* Tablet paisagem / notebooks compactos */
+  @media (max-width: 1024px) {
+    .section { padding: 56px 0; }
+    .hero { padding: 40px 0 56px; }
+    .hero-grid { gap: 32px; }
+    .hero-photo { height: 500px; }
+    .work img, .work video { height: 320px; }
+    .diff-grid { gap: 14px; }
+    .diff { padding: 20px; }
+  }
+
+  /* Tablet retrato */
+  @media (max-width: 860px) {
+    .hero-photo { height: min(500px, 62vh); }
+    .steps-grid { gap: 18px 22px; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .rating-card { max-width: 440px; width: 100%; margin: 0 auto; }
+    .final { padding: 56px 0; }
+  }
+
+  /* Celulares */
+  @media (max-width: 640px) {
+    body { font-size: 15.5px; }
+    .section { padding: 44px 0; }
+    .section-head { margin-bottom: 24px; }
+    .hero { padding: 26px 0 44px; }
+    .hero .sub { font-size: 16.5px; margin-bottom: 20px; }
+    .hero-badges { margin-bottom: 22px; }
+    .hero-photo { height: min(430px, 58vh); }
+    .trust { padding: 20px 0; }
+    .trust-grid { gap: 14px 10px; }
+    .work img, .work video { height: 300px; }
+    .pain { padding: 18px 20px; }
+    .qual { padding: 20px 22px; }
+    .quote { padding: 16px 18px; }
+    .faq-item summary { padding: 15px 16px; font-size: 15px; }
+    .faq-item .answer { padding: 0 16px 15px; }
+    .final { padding: 48px 0; }
+  }
+
+  /* Celulares estreitos */
+  @media (max-width: 420px) {
+    .nav { padding: 10px 14px; gap: 10px; }
+    .brand small { display: none; }
+    .brand img { width: 40px; height: 40px; }
+    .nav .btn-whats { padding: 9px 14px; font-size: 13.5px; }
+    .badge { font-size: 12.5px; padding: 6px 12px; }
+    .hero-cta .btn-whats, .final .btn-whats {
+      width: 100%;
+      justify-content: center;
+    }
+    .hero-cta .note { text-align: center; width: 100%; }
+    .pivot { font-size: 18px; }
+    .deliver-list li { font-size: 15px; }
+    .float-whats { width: 54px; height: 54px; right: 14px; }
+    .float-whats svg { width: 28px; height: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Navegação principal">
+    <a class="brand" href="#topo">
+      <img src="assets/logo.jpg" alt="Logo DH Móveis Planejados" width="46" height="46">
+      <span><strong>DH Móveis</strong><small>Planejados · Uberlândia</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#mecanismo">Como fazemos</a></li>
+      <li><a href="#entregaveis">Projetos</a></li>
+      <li><a href="#como-funciona">Passo a passo</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+    </ul>
+    <a class="btn-whats js-whats" href="#" aria-label="Pedir orçamento no WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.3-.3Z"/></svg>
+      Orçamento
+    </a>
+  </nav>
+</header>
+
+<main id="topo">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Móveis planejados que aproveitam <em>cada centímetro</em> da sua casa ou empresa</h1>
+        <p class="sub">Você aprova o projeto em 3D antes de qualquer corte, e quem fabrica é a nossa própria marcenaria. Há 17 anos fazendo móveis sob medida em Uberlândia, com prazo médio de 40 dias.</p>
+        <div class="hero-badges">
+          <span class="badge"><span class="star">★</span> 4,8 no Google · 32 avaliações</span>
+          <span class="badge">17 anos de mercado</span>
+          <span class="badge">Até 18x no cartão</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn-whats js-whats" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.3-.3Z"/></svg>
+            Pedir orçamento no WhatsApp
+          </a>
+          <span class="note">Resposta rápida · Visita e orçamento sem compromisso</span>
+        </div>
+      </div>
+      <figure class="hero-photo hero-carousel" aria-label="Vídeo de projeto entregue pela DH Móveis">
+        <video class="hc-slide is-active" src="assets/hero-projeto.mp4" muted autoplay loop playsinline preload="auto"></video>
+        <figcaption>Projetos entregues pela DH Móveis</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Barra de confiança -->
+  <section class="trust" aria-label="Números da DH Móveis">
+    <div class="wrap trust-grid">
+      <div><b>17 anos</b><span>de mercado em Uberlândia</span></div>
+      <div><b>★ 4,8</b><span>no Google (32 avaliações)</span></div>
+      <div><b>40 dias</b><span>de prazo médio de entrega</span></div>
+      <div><b>18x</b><span>parcelamento no cartão</span></div>
+    </div>
+  </section>
+
+  <!-- Amplificação da dor -->
+  <section class="section" id="dor">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Você já passou por isso?</span>
+        <h2>Mobiliar um espaço não deveria ser um risco</h2>
+      </div>
+      <div class="pain-grid">
+        <div class="pain">
+          <h3>Móvel pronto que não cabe</h3>
+          <p>Sobra vão na parede, falta gaveta onde você mais precisa, e o espaço que custou caro acaba mal aproveitado.</p>
+        </div>
+        <div class="pain">
+          <h3>Fechar negócio no escuro</h3>
+          <p>Pagar sem ver o resultado e só descobrir na entrega que ficou diferente do que você imaginava.</p>
+        </div>
+        <div class="pain">
+          <h3>Prazo que vira novela</h3>
+          <p>Marceneiro que promete, atrasa e some, enquanto sua mudança ou sua obra fica parada.</p>
+        </div>
+        <div class="pain">
+          <h3>Acabamento que não dura</h3>
+          <p>Porta desalinhada, gaveta emperrando depois de uns meses, e ninguém pra chamar quando o problema aparece.</p>
+        </div>
+      </div>
+      <p class="pivot">Não precisa ser assim. Há 17 anos fazemos diferente em Uberlândia.</p>
+    </div>
+  </section>
+
+  <!-- Mecanismo -->
+  <section class="section steps" id="mecanismo">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Nosso mecanismo</span>
+        <h2>O jeito DH: você aprova em 3D, nossa marcenaria fabrica</h2>
+        <p>Aqui o risco sai das suas mãos: você vê o ambiente pronto antes de fabricar, e quem projeta é quem fabrica. Sem intermediário pra atrasar ou encarecer.</p>
+      </div>
+      <div class="diff-grid">
+        <div class="diff">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div>
+          <h3>Projeto 3D antes de qualquer corte</h3>
+          <p>Você vê o ambiente pronto, ajusta o que quiser e só aprova quando estiver do seu jeito. Fechando o pedido, o projeto 3D é grátis.</p>
+        </div>
+        <div class="diff">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>Fabricação própria</h3>
+          <p>Sem atravessador: controle total de qualidade, acabamento e prazo. Entrega média de 40 dias, confirmada projeto a projeto.</p>
+        </div>
+        <div class="diff">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Garantia de 2 anos</h3>
+          <p>Montagem inclusa e dois anos de garantia. Se precisar, é só chamar no mesmo WhatsApp em que você fechou.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Entregáveis -->
+  <section class="section" id="entregaveis">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">O que você recebe</span>
+        <h2>Tudo incluso, do projeto à montagem</h2>
+      </div>
+      <ul class="deliver-list">
+        <li>Visita e medição gratuitas, sem compromisso</li>
+        <li>Projeto 3D do seu ambiente, grátis fechando o pedido</li>
+        <li>Móveis 100% sob medida, fabricados na nossa marcenaria</li>
+        <li>Montagem completa inclusa</li>
+        <li>Garantia de 2 anos em todos os móveis</li>
+        <li>Parcelamento em até 18x no cartão</li>
+      </ul>
+      <h3 class="gallery-title">Ambientes que já entregamos</h3>
+      <div class="portfolio-grid">
+        <figure class="work"><img src="assets/cozinha-branca.jpg" alt="Cozinha planejada branca com iluminação embutida" loading="lazy"><figcaption>Cozinha</figcaption></figure>
+        <figure class="work"><img src="assets/sala-integrada.jpg" alt="Sala de estar e jantar integrada com painel ripado de madeira" loading="lazy"><figcaption>Sala integrada</figcaption></figure>
+        <figure class="work"><img src="assets/cozinha-cinza.jpg" alt="Cozinha planejada cinza com bancada em madeira clara e painel ripado" loading="lazy"><figcaption>Cozinha e área gourmet</figcaption></figure>
+        <figure class="work" data-preview-skip><video src="assets/projeto-video-1.mp4" controls muted playsinline preload="metadata" aria-label="Vídeo de projeto entregue pela DH Móveis"></video><figcaption>Projeto em vídeo</figcaption></figure>
+        <figure class="work" data-preview-skip><video src="assets/projeto-video-2.mp4" controls muted playsinline preload="metadata" aria-label="Vídeo de projeto entregue pela DH Móveis"></video><figcaption>Projeto em vídeo</figcaption></figure>
+        <figure class="work" data-preview-skip><video src="assets/projeto-video-3.mp4" controls muted playsinline preload="metadata" aria-label="Vídeo de projeto entregue pela DH Móveis"></video><figcaption>Projeto em vídeo</figcaption></figure>
+      </div>
+      <p class="portfolio-more">Veja mais projetos no nosso <a href="https://www.instagram.com/dhmoveiss/" target="_blank" rel="noopener">Instagram @dhmoveiss</a></p>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section class="section steps" id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Simples e sem compromisso</span>
+        <h2>Do primeiro contato à montagem</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Chame no WhatsApp</h3>
+          <p>Conte o que você precisa. Respondemos rápido e agendamos uma visita gratuita.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Visita e medição</h3>
+          <p>Vamos até você, medimos o espaço e entendemos o seu estilo e a sua necessidade.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Projeto em 3D</h3>
+          <p>Você visualiza tudo antes de fabricar. E fechando o pedido, o projeto 3D sai de graça.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Fabricação e montagem</h3>
+          <p>Fabricamos na nossa marcenaria e montamos com equipe própria, com prazo médio de 40 dias.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qualificação -->
+  <section class="section" id="para-quem">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Para quem é</span>
+        <h2>Sua casa ou o seu negócio, em qualquer bairro de Uberlândia</h2>
+      </div>
+      <div class="qual-grid">
+        <div class="qual">
+          <h3>Residencial</h3>
+          <p>Para quem acabou de receber as chaves, está reformando ou quer dar vida nova a um ambiente:</p>
+          <ul>
+            <li>Cozinhas e áreas gourmet</li>
+            <li>Quartos e closets</li>
+            <li>Salas, painéis e home offices</li>
+            <li>Banheiros e lavanderias</li>
+          </ul>
+        </div>
+        <div class="qual">
+          <h3>Comercial</h3>
+          <p>Para quem está montando ou renovando um ponto e precisa de móveis que trabalhem pelo negócio:</p>
+          <ul>
+            <li>Lojas e pontos de venda</li>
+            <li>Escritórios e recepções</li>
+            <li>Consultórios e clínicas</li>
+          </ul>
+        </div>
+      </div>
+      <p class="qual-note">Seu projeto é em Uberlândia? Então a visita e o orçamento são de graça, em qualquer bairro da cidade.</p>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="section" id="avaliacoes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Quem já transformou a casa</span>
+        <h2>Clientes que recomendam</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="rating-card">
+          <div class="score">4,8</div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>32 avaliações no Google</p>
+          <a href="https://www.google.com/search?q=DH+M%C3%B3veis+Planejados+Uberl%C3%A2ndia" target="_blank" rel="noopener">Ver avaliações no Google</a>
+        </div>
+        <div class="quotes">
+          <blockquote class="quote">
+            <div class="q-stars" aria-label="5 estrelas">★★★★★</div>
+            "Serviço impecável! A DH Móveis foi profissional do início ao fim. Equipe pontual, atenciosa e o acabamento dos móveis planejados ficou perfeito. Superou minhas expectativas. Recomendo demais, amei o resultado na minha casa!"
+            <div class="who">Jefferson Tonelini · Avaliação no Google</div>
+          </blockquote>
+          <blockquote class="quote">
+            <div class="q-stars" aria-label="5 estrelas">★★★★★</div>
+            "Minha experiência com a DH Móveis Planejados foi muito positiva! Desde o atendimento, sempre muito atencioso e prestativo, até a qualidade do serviço entregue, fiquei muito satisfeito. A qualidade dos móveis, o cuidado na execução e o resultado final superaram minhas expectativas. Com certeza faria novos projetos com eles!"
+            <div class="who">Fabio Ribeiro de Oliveira · Avaliação no Google</div>
+          </blockquote>
+          <blockquote class="quote">
+            <div class="q-stars" aria-label="5 estrelas">★★★★★</div>
+            "Fizeram um armário na cozinha lá de casa, acabamento muito bom e o atendimento do Higor atendeu muito bem! Eu recomendo 100%."
+            <div class="who">Renato Ferreira · Avaliação no Google</div>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section steps" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2>O que você precisa saber</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Qual o prazo de entrega dos móveis?</summary>
+          <div class="answer">O prazo médio é de 40 dias, podendo variar conforme o tamanho do projeto. O prazo exato do seu ambiente é confirmado junto com o orçamento.</div>
+        </details>
+        <details class="faq-item">
+          <summary>O projeto 3D é gratuito?</summary>
+          <div class="answer">Sim. Fechando o pedido com a gente, o projeto 3D sai de graça. Você vê cada detalhe do ambiente antes de a fabricação começar.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Quais são as formas de pagamento?</summary>
+          <div class="answer">Parcelamos em até 18x no cartão de crédito. Outras condições podem ser combinadas diretamente no orçamento.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Os móveis têm garantia?</summary>
+          <div class="answer">Sim, todos os nossos móveis têm 2 anos de garantia.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Vocês atendem em qual região?</summary>
+          <div class="answer">Atendemos toda a cidade de Uberlândia-MG, tanto projetos residenciais quanto comerciais.</div>
+        </details>
+        <details class="faq-item">
+          <summary>A visita e o orçamento têm custo?</summary>
+          <div class="answer">Não. A visita para medição e o orçamento são gratuitos e sem compromisso. É só chamar no WhatsApp e agendar.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="final">
+    <div class="wrap">
+      <h2>Pronto para transformar seu ambiente?</h2>
+      <p>Agende uma visita sem compromisso. Medimos seu espaço, montamos o projeto em 3D e você decide com tudo na mão.</p>
+      <a class="btn-whats js-whats" href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.3-.3Z"/></svg>
+        Chamar no WhatsApp agora
+      </a>
+      <p class="place">
+        R. Monjolo, 348, Morumbi, Uberlândia-MG ·
+        <a href="https://www.google.com/maps/search/?api=1&query=DH+M%C3%B3veis+Planejados+R.+Monjolo+348+Uberl%C3%A2ndia" target="_blank" rel="noopener">Ver no mapa</a> ·
+        <a href="https://www.instagram.com/dhmoveiss/" target="_blank" rel="noopener">@dhmoveiss</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="ano"></span> DH Móveis Planejados · Uberlândia-MG</span>
+    <span>WhatsApp: <a class="js-whats" href="#">(34) 99797-4617</a></span>
+  </div>
+</footer>
+
+<a class="float-whats js-whats" href="#" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.3-.3Z"/></svg>
+</a>
+
+<script>
+  var WHATS_NUMBER = "5534997974617";
+  var WHATS_MSG = "Olá! Vi o site da DH Móveis e quero um orçamento.";
+  var whatsUrl = "https://wa.me/" + WHATS_NUMBER + "?text=" + encodeURIComponent(WHATS_MSG);
+
+  document.querySelectorAll(".js-whats").forEach(function (el) {
+    el.setAttribute("href", whatsUrl);
+    el.setAttribute("target", "_blank");
+    el.setAttribute("rel", "noopener");
+    el.addEventListener("click", function () {
+      if (typeof fbq === "function") fbq("track", "Contact");
+      if (typeof gtag === "function") gtag("event", "whatsapp_click", { event_category: "lead" });
+    });
+  });
+
+  document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // Carrossel automático do hero: cada vídeo toca até o fim e passa para o próximo
+  (function () {
+    var slides = Array.prototype.slice.call(document.querySelectorAll(".hero-carousel .hc-slide"));
+    if (!slides.length) return;
+    if (slides.length === 1) {
+      slides[0].loop = true;
+      slides[0].play().catch(function () {});
+      return;
+    }
+    var dotsWrap = document.querySelector(".hc-dots");
+    var current = 0;
+    var dots = slides.map(function (_, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "hc-dot" + (i === 0 ? " is-active" : "");
+      b.setAttribute("aria-label", "Vídeo " + (i + 1) + " de " + slides.length);
+      b.addEventListener("click", function () { show(i); });
+      dotsWrap.appendChild(b);
+      return b;
+    });
+    function show(i) {
+      slides[current].classList.remove("is-active");
+      slides[current].pause();
+      dots[current].classList.remove("is-active");
+      current = i;
+      var v = slides[current];
+      v.classList.add("is-active");
+      dots[current].classList.add("is-active");
+      v.currentTime = 0;
+      v.play().catch(function () {});
+      slides[(current + 1) % slides.length].preload = "auto";
+    }
+    slides.forEach(function (v, i) {
+      v.addEventListener("ended", function () { show((i + 1) % slides.length); });
+    });
+    slides[0].play().catch(function () {});
+    slides[1].preload = "auto";
+  })();
+</script>
+
+</body>
+</html>
